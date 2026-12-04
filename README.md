@@ -53,4 +53,4 @@ Please contact the corresponding author for the precise input version and resear
 
 ## Citation and status
 
-Please cite the accompanying manuscript by Junjun Huang, Xiaodong Yin and Junjie Liu, titled above. Add the journal DOI once it exists. Code was developed with AI assistance as disclosed in the manuscript; the numerical routines and archived output checks provide the computational basis for the reported results. The final author-approved release, including licensing and data access arrangements, remains the authors' responsibility.
+Please cite the accompanying manuscript by Junjun Huang, Xiaodong Yin, Junjie Liu, Jiahao Sun and Wenbo Sun, titled above. Add the journal DOI once it exists. Code was developed with AI assistance as disclosed in the manuscript; the numerical routines and archived output checks provide the computational basis for the reported results. The final author-approved release, including licensing and data access arrangements, remains the authors' responsibility.
